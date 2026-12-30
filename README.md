@@ -36,9 +36,11 @@ May 2026 - June 2026
 - Full Stack Development
 - Operating Systems
 
-#Coding Profiles
--Leetcode (https://leetcode.com/u/harini_shah/)
--Codeforces (https://codeforces.com/profile/harini_shah)
+## Coding Profiles
+
+- [LeetCode](https://leetcode.com/u/harini_shah/)
+- [Codeforces](https://codeforces.com/profile/harini_shah)
+- [Codolio](https://codolio.com/profile/harini_shah)
 
 #Certifications 
 - Google Cybersecurity Professional Certificat
